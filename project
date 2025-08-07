@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Eloheh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #e6f7f9;
+      color: #2e4e3f;
+        }
+        header {
+            background-color: #4ca087;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+        main {
+            padding: 2rem;
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4ca087;
+        }
+        ul {
+            margin-left: 1.5rem;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>About Eloheh</h1>
+    <p><strong>Empowering Wellness. Elevating Lives.</strong></p>
+</header>
+
+<main>
+    <section>
+        <h2>Our Story</h2>
+        <p>At Eloheh, we believe that access to compassionate, high-quality healthcare products and services is a right—not a privilege. 
+        Founded on the principle of holistic wellness and care for the whole person, Eloheh has grown from a small family-owned clinic into 
+        a trusted provider of innovative healthcare solutions for individuals and families across the region.</p>
+
+        <p><strong>Eloheh</strong> (pronounced <em>el-oh-HAY</em>) takes its name from a Cherokee word meaning "harmony" or "earth," reflecting 
+        our commitment to balance—between nature and science, prevention and treatment, people and purpose.</p>
+
+        <p>Our journey began in 2012 when our founder, <strong>Dr. Lila Thompson</strong>, a practicing physician and public health advocate, 
+        recognized a growing need for integrative healthcare services that bridged clinical expertise with everyday wellness. What started as a 
+        single clinic offering preventive care and health counseling soon expanded into a comprehensive healthcare brand offering:</p>
+    </section>
+
+    <section>
+        <h2>What We Do</h2>
+        <ul>
+            <li>Medical and wellness products (from supplements to mobility aids)</li>
+            <li>Virtual and in-person health consultations</li>
+            <li>Chronic disease management and wellness coaching</li>
+            <li>Community health outreach programs</li>
+            <li>Customized health plans for families and small businesses</li>
+        </ul>
+
+        <p>Whether you're managing a chronic condition, seeking preventive care, or simply striving for a healthier lifestyle, 
+        <strong>Eloheh</strong> is here to support every step of your journey.</p>
+    </section>
+</main>
+
+</body>
+</html>
